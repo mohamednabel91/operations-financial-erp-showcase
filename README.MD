@@ -1,94 +1,114 @@
-# 🏢 Operations & Financial ERP Workspace
+# Integrated Procurement, Finance & Fleet Management System
 
-## Integrated Petty Cash, Procurement, Fleet Maintenance & Reporting System
+**Integrated Operations Workspace | Python & Flask | V3.5.1**
 
-![Financial Overview Dashboard](screenshots/01_financial_dashboard.png)
+An independently developed web application that brings local procurement, petty cash, fleet maintenance and operational reporting into one workspace for multi-project teams.
 
-> **Note:** This repository serves as a product showcase and architectural overview. The source code is proprietary and closed-source. For live demonstrations, custom deployments, or licensing inquiries, please see the contact section below.
+> Portfolio and product showcase. The source code is closed-source. All screenshots use fictional demonstration data and neutral branding. Live demonstrations and custom deployment inquiries are welcome.
 
----
+![Financial overview](screenshots/01_financial_overview.png)
 
-## 🎯 Overview
+## Overview
 
-**Operations & Financial ERP Workspace** is a Python (Flask) web application designed to bring day-to-day procurement, petty cash, employee requests, and fleet expenses into a single centralized platform for multi-project operational environments.
+The project grew out of practical procurement and financial reconciliation workflows. It is designed to reduce repetitive spreadsheet work, improve visibility across departments and connect material requests with purchasing, receiving and financial records.
 
-Built with practical operational workflows in mind—especially for **Oil & Gas, Contracting, Logistics, and Multi-Project Teams**—the system reduces repetitive spreadsheet work and improves visibility from initial request through approval, purchase, receipt, and settlement.
+Potential use cases include oilfield services, contracting, logistics and other multi-project operational environments.
 
-**Current Release:** v3.4.6 (Active UI/UX & Workflow Preview)
+## Key modules
 
----
+| Module | Capabilities |
+| --- | --- |
+| Operations workspace | Overview, approval center, department monitoring and notifications |
+| Treasury & petty cash | Invoice tracking, bank and cash reconciliation, treasury cycles, advances, pending payables, partial settlements and outstanding balances |
+| Procurement | Material requests, supervisor and administrator reviews, item-level approvals, purchase queues, shopping lists, purchase batches and partial purchasing |
+| Receiving & returns | Partial deliveries, accepted quantities, material issues, replacements, supplier returns and actual refund tracking |
+| Material catalog | Material codes, reusable records, aliases, historical purchase prices and supplier records |
+| Fleet management | Vehicle records, driver assignments, maintenance expenses, mileage, workshop history and vehicle registration/transfer requests |
+| Reporting & analytics | Historical search, spending charts, project and department filters, Excel and PDF exports, gross and net procurement spending |
+| Access & governance | Administrator, supervisor and employee roles, employee registration approval, temporary supervisor delegation and audit history |
+| Backup & recovery | Manual backups, backup verification and offline restoration tools; scheduled backups require hosting configuration |
 
-## ✨ Key Modules & Capabilities
-
-* **Treasury & Petty Cash:** Invoice entry, cost-center/category allocations, bank and cash-on-hand reconciliation, advances, pending payables, invoice splitting, and partial settlements.
-* **Procurement Workflow:** Material requests, item-level reviews/approvals, purchase queues, shopping lists, purchase batches, purchase invoices, and partial purchasing.
-* **Receiving & Returns:** Partial deliveries, material issues, replacements, supplier returns, and separate refund tracking.
-* **Material Catalog:** Reusable material records, item details, pricing reference, and operational history.
-* **Fleet & Operations:** Vehicle expense history tied to plate numbers, vehicle requests, project cost routing, and maintenance records.
-* **Access & Governance:** Administrator, supervisor, and employee roles, project/department access controls, temporary acting supervisor assignment, and audit history.
-* **Reporting & Analytics:** Formatted Excel accounting exports (`openpyxl`), internal reporting, search across historical records, and interactive charts (`Chart.js`).
-* **System Operations:** Notifications, structured database backups, and restoration tools.
-
----
-
-## 🔄 Procurement & Settlement Workflow
+## Procurement workflow
 
 ```mermaid
-flowchart LR
-    A[Employee Request] --> B[Supervisor Review]
-    B --> C[Admin Approval]
-    C --> D[Purchase Queue & Batch]
-    D --> E[Purchase Invoice]
+flowchart TD
+    A[Employee material request] --> B[Supervisor review]
+    B --> C[Administrator review]
+    C --> D[Purchase queue]
+    D --> E[Purchase batch and invoice]
     E --> F[Receiving]
-    F --> G[Completion]
-    F --> H[Issue / Return]
-    H --> I[Replacement or Refund]
+    F --> G[Accepted materials]
+    F --> H[Material issue]
+    H --> I[Replacement or return]
+    I --> J[Refund tracking where applicable]
 ```
 
-The system separates requested quantities and estimated costs from actual purchasing and financial posting, while tracking refunds and adjustments cleanly against original records.
+Requested, approved, purchased and received quantities are tracked separately. Estimated costs are distinguished from actual financial transactions. Refunds are tracked separately from purchases until received.
 
----
+### Example: from request to refund
 
-## 🖼️ Interface Showcase
+The demonstration includes a request for 100 safety gloves, of which 60 are purchased at KWD 1.500 per unit. The receiving workspace shows 40 accepted, 5 with reported issues and 15 awaiting delivery. A return is recorded for the 5 affected units, with KWD 7.500 pending refund. This illustrates how procurement, receiving and financial records relate to one another.
 
-| Fleet & Vehicle Maintenance | Search & Historical Records |
-| :---: | :---: |
-| ![Fleet & Vehicles](screenshots/02_fleet_maintenance.png) | ![Search & History](screenshots/03_search_history.png) |
+## Interface showcase
 
-| Material Requests & Timeline | Purchase Workspace & Partial Delivery |
-| :---: | :---: |
-| ![Material Requests](screenshots/04_material_requests.png) | ![Purchase Workspace](screenshots/05_purchase_workspace.png) |
+The following screenshots illustrate selected workflows using fictional data. The complete gallery is available in the [screenshots folder](screenshots/).
 
----
+### Finance and operations
 
-## 🛠️ Technology Stack
+| Treasury reconciliation | Fleet management |
+| --- | --- |
+| ![Treasury reconciliation](screenshots/04_treasury_reconciliation.png) | ![Fleet management](screenshots/06_fleet_management.png) |
+
+### Procurement and receiving
+
+| Material requests | Purchase queue |
+| --- | --- |
+| ![Material requests](screenshots/10_material_requests.png) | ![Purchase queue](screenshots/11_purchase_queue.png) |
+
+| Receiving and partial delivery | Returns and refunds |
+| --- | --- |
+| ![Receiving](screenshots/12_receiving.png) | ![Returns and refunds](screenshots/16_returns_refunds.png) |
+
+### Catalog and reporting
+
+| Material catalog | Procurement reports |
+| --- | --- |
+| ![Material catalog — dark mode](screenshots/13_material_catalog_dark.png) | ![Procurement reports](screenshots/15_procurement_reports.png) |
+
+### Access and system administration
+
+| Employee registration | Backup center |
+| --- | --- |
+| ![Employee registration](screenshots/22_employee_registration.png) | ![Backup center](screenshots/20_backup_restore.png) |
+
+The interface also supports light and dark themes.
+
+## Technology stack
 
 | Layer | Technology |
 | --- | --- |
 | Backend | Python, Flask |
-| Database | SQLite / Relational SQL |
+| Database | SQLite, SQL |
 | Frontend | HTML, Jinja2, CSS, JavaScript |
-| Charts & Analytics | Chart.js |
-| Excel & Document Exports | `openpyxl`, ReportLab |
-| Hosting & Deployment | WSGI-ready (Tested on PythonAnywhere) |
+| Charts | Chart.js |
+| Excel and PDF reporting | OpenPyXL, ReportLab |
+| Deployment | WSGI; tested on PythonAnywhere |
 
----
+## Project status and repository scope
 
-## 📌 Project Status & Repository Scope
+**Version:** V3.5.1 — Portfolio demonstration of the current application.
 
-The application is under active development with core workflows and role-based access tested in a hosted preview environment, with ongoing enhancements to UI/UX, reporting, and operational testing prior to broader rollout.
+The system remains under active development. Core workflows have been tested in a hosted preview environment. The portfolio demonstration is separate from operational data and does not imply formal organizational adoption.
 
-This repository is strictly a **portfolio and product showcase**. Live company data, real employee/supplier records, credentials, production secrets, and full source code are excluded; all visible data is demonstration data only.
+This repository contains documentation and demonstration screenshots only. Full source code, databases, credentials, production configuration, real employee and supplier records, and company financial data are excluded from the showcase.
 
----
+## Contact
 
-## 🤝 Demo, Custom Solutions & Contact
+For a demonstration, custom workflow automation or commercial deployment inquiries:
 
-Interested in a live walkthrough, custom workflow automation, or commercial deployment inquiries?
-
-* **Author:** Mohamed Nabel — Procurement, Operations & Python Application Development
-* **LinkedIn:** [linkedin.com/in/mohamed-abdeldayem-b80174a5](https://www.linkedin.com/in/mohamed-abdeldayem-b80174a5)
-* **GitHub:** [github.com/MidoNabil91](https://github.com/MidoNabil91)
-* **Location:** Kuwait (GCC & Remote Inquiries Welcome)
+- **Author:** Mohamed Nabel — Procurement, Operations & Python Application Development
+- **LinkedIn:** [Mohamed Abdeldayem](https://www.linkedin.com/in/mohamed-abdeldayem-b80174a5)
+- **GitHub:** [MidoNabil91](https://github.com/MidoNabil91)
+- **Location:** Kuwait (GCC & remote inquiries welcome)
 
 © 2026 Mohamed Nabel. All rights reserved.
