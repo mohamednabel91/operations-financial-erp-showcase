@@ -73,7 +73,7 @@ The following screenshots illustrate selected workflows using fictional data. Th
 
 | Material catalog | Procurement reports |
 | --- | --- |
-| ![Material catalog — dark mode](screenshots/13_material_catalog_dark.png) | ![Procurement reports](screenshots/15_procurement_reports.png) |
+| ![Material catalog](screenshots/13_material_catalog.png) | ![Procurement reports](screenshots/15_procurement_reports.png) |
 
 ### Access and system administration
 
