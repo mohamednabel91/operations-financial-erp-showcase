@@ -108,7 +108,7 @@ For a demonstration, custom workflow automation or commercial deployment inquiri
 
 - **Author:** Mohamed Nabel — Procurement, Operations & Python Application Development
 - **LinkedIn:** [Mohamed Abdeldayem](https://www.linkedin.com/in/mohamed-abdeldayem-b80174a5)
-- **GitHub:** [MidoNabil91](https://github.com/MidoNabil91)
+- **GitHub:** [mohamednabel91](https://github.com/mohamednabel91)
 - **Location:** Kuwait (GCC & remote inquiries welcome)
 
 © 2026 Mohamed Nabel. All rights reserved.
