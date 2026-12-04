@@ -104,9 +104,9 @@ This repository contains documentation and demonstration screenshots only. Full 
 
 ## Contact
 
-For a demonstration, custom workflow automation or commercial deployment inquiries:
+For a demo, custom workflow automation or commercial inquiries:
 
-- **Author:** Mohamed Nabel — Procurement, Operations & Python Application Development
+- **Author:** Mohamed Nabel - Procurement, Operations & Python Application Development
 - **LinkedIn:** [Mohamed Abdeldayem](https://www.linkedin.com/in/mohamed-abdeldayem-b80174a5)
 - **GitHub:** [mohamednabel91](https://github.com/mohamednabel91)
 - **Location:** Kuwait (GCC & remote inquiries welcome)
