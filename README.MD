@@ -110,7 +110,7 @@ The following screenshots illustrate selected workflows using fictional data. Th
 
 ## Project status and repository scope
 
-**Version:** V3.8.0 — Portfolio demonstration of the current application.
+**Version:** V3.8.0 - Portfolio demonstration of the current application.
 
 The system remains under active development. Core workflows have been tested in a hosted trial environment. The portfolio demonstration is separate from operational data and does not imply formal organizational adoption.
 
@@ -118,23 +118,23 @@ This repository contains documentation and demonstration screenshots only. Full 
 
 ## Version History
 
-### V3.8.0 — Slate & Khaki
+### V3.8.0 - Slate & Khaki
 
 - Slate and khaki palette, collapsible sidebar with an icon rail, page search and pending counts, cleaner tables and themed drop-down lists
 
-### V3.7.0 — Design System
+### V3.7.0 - Design System
 
 - Design tokens with light and dark values, shared components and WCAG AA contrast across pages
 
-### V3.6.0 — Workspace Refresh
+### V3.6.0 - Workspace Refresh
 
 - Administrator overview, invoice dialog with date pickers, Unpaid to Staff card, vehicle repair tracker export and automated smoke tests
 
-### V3.5.1 — Final polish preview
+### V3.5.1 - Final polish preview
 
 - Refined material cards, receiving and refund progress, purchase quantity visibility and procurement report summaries
 
-### V3.5.0 — Interface update
+### V3.5.0 - Interface update
 
 - Consistent summary cards, status indicators, search filters and tables across procurement, staff and account pages; light and dark themes
 
@@ -143,8 +143,9 @@ This repository contains documentation and demonstration screenshots only. Full 
 For a demo, custom workflow automation or commercial inquiries:
 
 - **Author:** Mohamed Nabel - Procurement, Operations & Python Application Development
-- **LinkedIn:** [Mohamed Abdeldayem](https://www.linkedin.com/in/mohamed-abdeldayem-b80174a5)
+- **LinkedIn:** [Mohamed Nabel Abdeldayem](https://www.linkedin.com/in/mohamed-nabel-abdeldayem-b80174a5)
 - **GitHub:** [mohamednabel91](https://github.com/mohamednabel91)
+- **Website:** [mohamed-nabel.pages.dev](https://mohamed-nabel.pages.dev)
 - **Location:** Kuwait (GCC & remote inquiries welcome)
 
 © 2026 Mohamed Nabel. All rights reserved.
