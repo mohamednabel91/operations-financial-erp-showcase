@@ -1,6 +1,6 @@
 # Integrated Procurement, Finance & Fleet Management System
 
-## Integrated Operations Workspace | Python & Flask | V3.8.0
+## Integrated Operations Workspace | Python & Flask | V3.8.3
 
 An independently developed web application that brings local procurement, petty cash, fleet maintenance and operational reporting into one workspace for multi-project teams.
 
@@ -27,6 +27,14 @@ Potential use cases include oilfield services, contracting, logistics and other 
 | Reporting & analytics | Historical search, spending charts, project and department filters, Excel and PDF exports, gross and net procurement spending |
 | Access & governance | Administrator, supervisor and employee roles, employee registration approval, temporary supervisor delegation and audit history |
 | Backup & recovery | Manual backups, backup verification and offline restoration tools; scheduled backups require hosting configuration |
+
+## mn Brand and About Window (V3.8.1 - V3.8.3)
+
+The workspace now carries the author's mn brand from brand kit v1.2: the mn mark in the sidebar, the mn lockup on the sign-in page, an mn favicon on every page, and the mark on the developer card in the About window, switching with the light and dark theme.
+
+The About window lists the main features and four contact buttons: GitHub, LinkedIn, WhatsApp and Website. Project names across the interface are neutral ("Project A & Project B").
+
+![About window](screenshots/26_about.png)
 
 ## Slate & Khaki Interface (V3.8.0)
 
@@ -110,13 +118,25 @@ The following screenshots illustrate selected workflows using fictional data. Th
 
 ## Project status and repository scope
 
-**Version:** V3.8.0 - Portfolio demonstration of the current application.
+**Version:** V3.8.3 - Portfolio demonstration of the current application.
 
 The system remains under active development. Core workflows have been tested in a hosted trial environment. The portfolio demonstration is separate from operational data and does not imply formal organizational adoption.
 
 This repository contains documentation and demonstration screenshots only. Full source code, databases, credentials, production configuration, real employee and supplier records, and company financial data are excluded from the showcase.
 
 ## Version History
+
+### V3.8.3 - About links
+
+- Four contact buttons in the About window (GitHub, LinkedIn, WhatsApp, Website), a new developer title and neutral project naming in the top bar, Overview and tab titles
+
+### V3.8.2 - mn brand logo
+
+- mn logo in the sidebar, sign-in page and About window, and an mn favicon on every page
+
+### V3.8.1 - Developer logo
+
+- Developer logo in the About window, matching the light and dark themes
 
 ### V3.8.0 - Slate & Khaki
 
