@@ -1,6 +1,6 @@
 # Integrated Procurement, Finance & Fleet Management System
 
-## Integrated Operations Workspace | Python & Flask | V4.1.0
+## Integrated Operations Workspace | Python & Flask | V4.1.1
 
 An independently developed web application that brings local procurement, petty cash, fleet maintenance and operational reporting into one workspace for multi-project teams.
 
@@ -30,7 +30,7 @@ Potential use cases include oilfield services, contracting, logistics and other 
 | Access & governance | Seven roles, authenticator sign-in for management accounts, project and department access, temporary delegation between managers and audit history |
 | Backup & recovery | Manual backups, backup verification and a restore that closes every account until the CEO signs in again; scheduled backups require hosting configuration |
 
-## Public Demo (V4.1.0)
+## Public Demo (V4.1.0 - V4.1.1)
 
 The [live demo](https://mohamednabel91.pythonanywhere.com/?from=github) opens on a card for each role, and one click enters the application as that person: Procurement Manager, CEO, Project Manager, Procurement Officer, Supervisor, Employee or IT Administrator.
 
@@ -39,7 +39,9 @@ The [live demo](https://mohamednabel91.pythonanywhere.com/?from=github) opens on
 - **Separate from a working installation:** the demo has its own kind of database, and a normal installation refuses to open it.
 - **Visits are counted as daily totals only,** without names or addresses.
 
-The same release cancels an employee request when its invoice is deleted, with a required reason the employee can see, and fits every page to a phone screen.
+V4.1.0 also cancels an employee request when its invoice is deleted, with a required reason the employee can see, and fits every page to a phone screen.
+
+V4.1.1 polishes the demo: the current month always has expenses to look at, forms can be tried without an authenticator code, and each role starts with a short list of notifications. The fleet list shows the project under the plate number.
 
 ## Enterprise Workflow (V4.0.0)
 
@@ -128,9 +130,9 @@ The following screenshots illustrate selected workflows using fictional data. Th
 | --- | --- |
 | ![Fund reconciliation](screenshots/04_treasury_reconciliation.png) | ![Analytics and charts](screenshots/09_analytics_charts.png) |
 
-| Approval center | Vehicle requests |
+| Approval center | Fleet management |
 | --- | --- |
-| ![Approval center](screenshots/02_approval_center.png) | ![Vehicle registrations and transfers](screenshots/07_vehicle_requests_transfers.png) |
+| ![Approval center](screenshots/02_approval_center.png) | ![Fleet list with the repair history of one vehicle](screenshots/06_fleet_management.png) |
 
 ### Procurement
 
@@ -166,13 +168,17 @@ The following screenshots illustrate selected workflows using fictional data. Th
 
 ## Project status and repository scope
 
-**Version:** V4.1.0 - Portfolio demonstration of the current application.
+**Version:** V4.1.1 - Portfolio demonstration of the current application.
 
 The system remains under active development. Core workflows are tested with synthetic data, and the public demo runs on PythonAnywhere. The portfolio demonstration is separate from operational data and does not imply formal organizational adoption.
 
 This repository contains documentation and demonstration screenshots only. Full source code, databases, credentials, production configuration, real employee and supplier records, and company financial data are excluded from the showcase.
 
 ## Version History
+
+### V4.1.1 - Demo Polish
+
+- Demo data with expenses in the current month, demo forms that can be sent without an authenticator code, fewer unread notifications and a clearer fleet list
 
 ### V4.1.0 - Public Demo
 
